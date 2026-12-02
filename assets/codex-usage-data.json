@@ -1,12 +1,12 @@
 {
-  "capturedAt": "2026-11-29T23:40:48.296Z",
+  "capturedAt": "2026-12-02T01:22:24.942Z",
   "source": "Codex account/usage/read",
   "summary": {
-    "lifetimeTokens": 26073860039,
+    "lifetimeTokens": 26741869249,
     "peakDailyTokens": 2161724678,
     "longestRunningTurnSec": 90783,
-    "currentStreakDays": 121,
-    "longestStreakDays": 121
+    "currentStreakDays": 124,
+    "longestStreakDays": 124
   },
   "dailyUsageBuckets": [
     {
@@ -588,6 +588,18 @@
     {
       "startDate": "2026-11-28",
       "tokens": 566298648
+    },
+    {
+      "startDate": "2026-11-29",
+      "tokens": 490387657
+    },
+    {
+      "startDate": "2026-11-30",
+      "tokens": 118351532
+    },
+    {
+      "startDate": "2026-12-01",
+      "tokens": 59270021
     }
   ]
 }
